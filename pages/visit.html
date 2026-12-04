@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book a Visit | Roong Aroon International School</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/script.js" defer></script>
+</head>
+<body>
+<header class="site-header" id="top">
+  <a class="brand" href="../index.html" aria-label="Roong Aroon International School home">
+    <span class="brand-name">Roong Aroon</span><span class="brand-subtitle">INTERNATIONAL SCHOOL</span>
+  </a>
+  <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+  <nav class="main-nav" aria-label="Main navigation">
+    <a href="programmes.html">PROGRAMMES</a><a href="learning.html">LEARNING</a>
+    <a href="environment.html">ENVIRONMENT</a><a href="campus.html">CAMPUS</a>
+    <a href="admissions.html">ADMISSIONS</a>
+    <a class="nav-visit" href="visit.html">BOOK A VISIT</a>
+  </nav>
+</header>
+
+<main>
+  <section class="visit-hero">
+    <div class="visit-hero-image" role="img" aria-label="Roong Aroon school campus entrance"></div>
+    <div class="visit-hero-wash"></div>
+    <div class="page-width visit-hero-content">
+      <p class="section-kicker">ADMISSIONS · VISIT OUR CAMPUS</p>
+      <h1>Come curious.<br>Leave inspired.</h1>
+      <p>Meet our community, explore our learning spaces and discover whether Roong Aroon is the right place for your child.</p>
+    </div>
+  </section>
+
+  <section class="booking-section" id="enquiry">
+    <div class="page-width booking-layout">
+      <aside class="booking-aside">
+        <div class="section-kicker">YOUR CAMPUS EXPERIENCE</div>
+        <h2>See learning<br>come to life.</h2>
+        <p>A private visit gives your family the chance to experience the campus at a pace that works for you.</p>
+        <ul class="visit-inclusions">
+          <li><span>01</span><div><strong>Meet the community</strong><small>Learn from a member of our admissions team</small></div></li>
+          <li><span>02</span><div><strong>Explore the campus</strong><small>Visit classrooms, shared spaces and gardens</small></div></li>
+          <li><span>03</span><div><strong>Ask every question</strong><small>Discuss programmes, admissions and life at school</small></div></li>
+        </ul>
+      </aside>
+
+      <form class="booking-form" id="booking-form">
+        <div class="booking-form-heading">
+          <div>
+            <span>PRIVATE CAMPUS TOUR</span>
+            <h2>Request a visit</h2>
+          </div>
+          <span class="booking-step">01 / 01</span>
+        </div>
+
+        <div class="form-row">
+          <label>Parent or guardian name
+            <input type="text" name="parentName" placeholder="Full name" required>
+          </label>
+          <label>Email address
+            <input type="email" name="email" placeholder="name@example.com" required>
+          </label>
+        </div>
+        <div class="form-row">
+          <label>Phone number (include country code)
+            <input type="tel" name="phone" autocomplete="tel" inputmode="tel" placeholder="+66 81 234 5678">
+          </label>
+          <label>Child's grade
+            <select name="grade" required>
+              <option value="">Please select</option>
+              <option value="Grade 6">Grade 6</option>
+              <option value="Grade 7">Grade 7</option>
+              <option value="Grade 8">Grade 8</option>
+              <option value="Grade 9">Grade 9</option>
+              <option value="Grade 10">Grade 10</option>
+              <option value="Grade 11">Grade 11</option>
+              <option value="Grade 12">Grade 12</option>
+            </select>
+          </label>
+        </div>
+        <div class="form-row">
+          <label>Programme of interest
+            <select name="programme" required>
+              <option value="">Please select</option>
+              <option>Middle Years Programme</option>
+              <option>Diploma Programme</option>
+              <option>Career-related Programme</option>
+            </select>
+          </label>
+          <label>Preferred date
+            <input type="date" name="date" id="visit-date" required>
+          </label>
+        </div>
+        <fieldset class="time-fieldset">
+          <legend>Preferred time</legend>
+          <div class="time-options">
+            <label><input type="radio" name="time" value="09:00" checked><span>9:00 AM</span></label>
+            <label><input type="radio" name="time" value="10:30"><span>10:30 AM</span></label>
+            <label><input type="radio" name="time" value="13:30"><span>1:30 PM</span></label>
+            <label><input type="radio" name="time" value="15:00"><span>3:00 PM</span></label>
+          </div>
+        </fieldset>
+        <label class="message-label">Anything you'd like us to know?
+          <textarea name="message" rows="3" placeholder="Tell us about your child or any questions you have."></textarea>
+        </label>
+        <div class="form-submit">
+          <button class="button button-dark" type="submit">REQUEST MY VISIT <span>→</span></button>
+          <p>Our admissions team will confirm your visit by email.</p>
+        </div>
+        <p class="booking-success" id="booking-success" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <section class="visit-contact" id="contact">
+    <div class="page-width visit-contact-grid">
+      <div>
+        <span class="section-kicker">NEED A LITTLE MORE INFORMATION?</span>
+        <h2>Talk with admissions.</h2>
+      </div>
+      <div class="contact-detail">
+        <span>PHONE</span>
+        <a href="tel:+6629437000">+66 2 943 7000</a>
+      </div>
+      <div class="contact-detail">
+        <span>EMAIL</span>
+        <a href="mailto:admissions@roong-aroon.ac.th">admissions@roong-aroon.ac.th</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="page-width footer-links-grid">
+    <div class="footer-about">
+      <a class="brand footer-brand" href="../index.html"><span class="brand-name">Roong Aroon</span><span class="brand-subtitle">INTERNATIONAL SCHOOL</span></a>
+      <p>Learning that begins with a question.</p>
+    </div>
+    <div class="footer-menu">
+      <h3>EXPLORE</h3>
+      <a href="../index.html">Home</a><a href="programmes.html">Programmes</a>
+      <a href="learning.html">Learning</a><a href="environment.html">Environment</a>
+    </div>
+    <div class="footer-menu">
+      <h3>OUR SCHOOL</h3>
+      <a href="campus.html">Campus</a><a href="admissions.html">Admissions</a>
+      <a href="visit.html">Book a visit</a>
+    </div>
+    <div class="footer-menu">
+      <h3>GET IN TOUCH</h3>
+      <a href="visit.html#enquiry">Visit enquiry</a><a href="visit.html#contact">Contact information</a>
+      <a href="#top" class="back-top">BACK TO TOP ↑</a>
+    </div>
+  </div>
+  <div class="page-width footer-bottom">
+    <span>© <span class="year"></span> Roong Aroon International School</span>
+    <span>Bangkok, Thailand</span>
+  </div>
+</footer>
+</body>
+</html>

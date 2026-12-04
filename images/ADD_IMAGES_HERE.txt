@@ -1,0 +1,3 @@
+Add your own school photographs here:
+- campus.jpg (wide hero background)
+- garden.jpg (environment section)
